@@ -1,0 +1,25 @@
+{
+  "arm": "dense",
+  "seed": 5102,
+  "history": [
+    {
+      "epoch": 0,
+      "validation_s": 0.5304938422309028
+    },
+    {
+      "epoch": 1,
+      "validation_s": 0.5637693051938658
+    },
+    {
+      "epoch": 2,
+      "validation_s": 0.5700581868489584
+    }
+  ],
+  "best_epoch": 2,
+  "training_graphs": 1008,
+  "updates": 2016,
+  "training_calls": 64512,
+  "simulation_seconds": 19.364814686821774,
+  "other_update_seconds": 1.5087673948146403,
+  "sha256": "8c5c5ed0cca5102b76668f5ed1d3e15a66e98b6d95b2829b3579774a81abe076"
+}

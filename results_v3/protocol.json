@@ -1,0 +1,24 @@
+{
+  "repeats": 84,
+  "sizes": [
+    32,
+    64,
+    128
+  ],
+  "seeds": [
+    5101,
+    5102,
+    5103,
+    5104,
+    5105
+  ],
+  "epochs": 2,
+  "validation_repeats": 3,
+  "test_repeats": 4,
+  "training_sparse_fraction": 0.5,
+  "extra_edges_fraction": 0.22,
+  "candidates": 8,
+  "training_calls_per_update": 32,
+  "torch": "2.15.0",
+  "numpy": "2.5.5"
+}
