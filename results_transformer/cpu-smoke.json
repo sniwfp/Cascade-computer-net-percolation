@@ -1,0 +1,21 @@
+{
+  "smoke": true,
+  "device": "cpu",
+  "hardware": "CPU",
+  "parameters": 2672101,
+  "train_graphs": 4,
+  "history": [
+    {
+      "epoch": 1,
+      "validation_s": 0.4510904947916667
+    },
+    {
+      "epoch": 2,
+      "validation_s": 0.470703125
+    }
+  ],
+  "test": {
+    "load": 0.4611002604166667,
+    "transformer": 0.482666015625
+  }
+}
