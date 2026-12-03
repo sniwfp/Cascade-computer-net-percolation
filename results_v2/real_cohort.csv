@@ -1,0 +1,158 @@
+operator,file,date,snapshots,nodes,lcc,retained,selection
+aarnet,Aarnet.graphml,2010_08,1,19,19,1.0,v1 operator
+abilene,Abilene.graphml,2005_02,1,11,11,1.0,v1 operator
+abovenet,Abvt.graphml,2011_01,1,23,23,1.0,v1 operator
+aconet,Aconet.graphml,2009_06,1,23,23,1.0,v1 operator
+agis,Agis.graphml,2011_01,1,25,25,1.0,v1 operator
+ai3,Ai3.graphml,2006_02,1,10,10,1.0,v1 operator
+airtel,Airtel.graphml,2010_08,1,16,16,1.0,v1 operator
+amres,Amres.graphml,2011_07,1,25,25,1.0,included
+ans,Ans.graphml,2011_01,1,18,18,1.0,v1 operator
+arn,Arn.graphml,2010_10,1,30,30,1.0,v1 operator
+arnes,Arnes.graphml,2010_10,1,34,34,1.0,v1 operator
+asnet-am,AsnetAm.graphml,2008,1,65,65,1.0,v1 operator
+atmnet,Atmnet.graphml,2011_01,1,21,21,1.0,v1 operator
+att north america,AttMpls.graphml,2007-2008,1,25,25,1.0,v1 operator
+azrena,Azrena.graphml,2010_10,1,22,22,1.0,v1 operator
+bandcon,Bandcon.graphml,2011_01,1,22,21,0.9545454545454546,v1 operator
+basnet,Basnet.graphml,2008,1,7,7,1.0,component size outside 10..200
+bbnplanet,Bbnplanet.graphml,2011_01,1,27,27,1.0,v1 operator
+bell canada,Bellcanada.graphml,<2005,1,48,48,1.0,v1 operator
+bell south,Bellsouth.graphml,<2005,1,51,51,1.0,v1 operator
+belnet,Belnet2010.graphml,2010,9,22,22,1.0,v1 operator
+bics,Bics.graphml,2011_01,1,33,33,1.0,v1 operator
+biznetworks,Biznet.graphml,2011_01,1,29,29,1.0,v1 operator
+bsonetworksolutions,BsonetEurope.graphml,2011_01,1,18,18,1.0,v1 operator
+bt asia-pacific,BtAsiaPac.graphml,2010_08,1,20,20,1.0,v1 operator
+bt europe,BtEurope.graphml,2010_08,1,24,24,1.0,v1 operator
+bt latin america,BtLatinAmerica.graphml,2010_08,1,51,45,0.8823529411764706,v1 operator
+bt north america,BtNorthAmerica.graphml,2010_08,1,36,36,1.0,v1 operator
+btn,BeyondTheNetwork.graphml,<2005,1,53,53,1.0,v1 operator
+canerie,Canerie.graphml,2010_10,1,32,32,1.0,v1 operator
+carnet,Carnet.graphml,2010_08,1,44,44,1.0,v1 operator
+cernet,Cernet.graphml,2006_11,1,41,41,1.0,v1 operator
+cesnet,Cesnet201006.graphml,2010_06,10,52,52,1.0,v1 operator
+china telecom,Chinanet.graphml,2010_08,1,42,42,1.0,v1 operator
+claranet,Claranet.graphml,2010_08,1,15,15,1.0,v1 operator
+cogent,Cogentco.graphml,2010_08,1,197,197,1.0,v1 operator
+colt telecom,Colt.graphml,2010_08,1,153,153,1.0,v1 operator
+columbus networks,Columbus.graphml,2010_08,1,70,70,1.0,v1 operator
+compuserve,Compuserve.graphml,2011_01,1,14,14,1.0,included
+crl,CrlNetworkServices.graphml,2011_01,1,33,33,1.0,v1 operator
+cudi,Cudi.graphml,2010_10,1,51,51,1.0,v1 operator
+cwix,Cwix.graphml,2011_01,1,36,36,1.0,v1 operator
+cynet,Cynet.graphml,2010_10,1,30,30,1.0,v1 operator
+dataxchange,Dataxchange.graphml,2011_01,1,6,6,1.0,component size outside 10..200
+deutsche telecom,DeutscheTelekomIpTransitIpPopsOnly.graphml,D,1,39,30,0.7692307692307693,v1 operator
+deutsche telekom,DeutscheTelekom.graphml,2010_08,1,39,30,0.7692307692307693,v1 operator
+dfn,Dfn.graphml,2011_01,1,58,58,1.0,v1 operator
+digex,Digex.graphml,2011_01,1,31,31,1.0,v1 operator
+easynet,Easynet.graphml,2010_08,1,19,19,1.0,v1 operator
+eenet,Eenet.graphml,2009_06,1,13,13,1.0,v1 operator
+electric lightwave,EliBackbone.graphml,<2005,1,20,20,1.0,v1 operator
+epoch,Epoch.graphml,2011_01,1,6,6,1.0,component size outside 10..200
+ernet,Ernet.graphml,2010_10,1,30,30,1.0,v1 operator
+esnet,Esnet.graphml,2007_12,1,68,68,1.0,v1 operator
+evolink,Evolink.graphml,2011_01,1,37,37,1.0,v1 operator
+fatman,Fatman.graphml,2011_01,1,17,17,1.0,v1 operator
+fccn,Fccn.graphml,2011_03,1,23,23,1.0,v1 operator
+forthnet,Forthnet.graphml,2010_08,1,62,62,1.0,v1 operator
+gambia,Gambia.graphml,2001_07,1,28,28,1.0,v1 operator
+garr,Garr201201.graphml,2011_11,33,61,61,1.0,v1 operator
+geant,Geant2012.graphml,2012_03,6,40,40,1.0,v1 operator
+getnet,Getnet.graphml,2011_01,1,7,7,1.0,component size outside 10..200
+globalnetru,Gblnet.graphml,2011_01,1,8,8,1.0,component size outside 10..200
+globenet,Globenet.graphml,2009,1,67,67,1.0,v1 operator
+goodnet,Goodnet.graphml,2011_01,1,17,17,1.0,v1 operator
+grena,Grena.graphml,2008,1,16,16,1.0,included
+gridnet,Gridnet.graphml,2011_01,1,9,9,1.0,component size outside 10..200
+grnet,Grnet.graphml,2010_10,1,37,37,1.0,v1 operator
+gts ce,GtsCe.graphml,2010_10,1,149,149,1.0,v1 operator
+gts czech republic,GtsCzechRepublic.graphml,2010_10,1,32,32,1.0,v1 operator
+gts hungary,GtsHungary.graphml,2010_10,1,30,30,1.0,v1 operator
+gts poland,GtsPoland.graphml,2010_10,1,33,33,1.0,v1 operator
+gts romania,GtsRomania.graphml,2010_10,1,21,21,1.0,v1 operator
+gts slovakia,GtsSlovakia.graphml,2011_01,1,35,35,1.0,v1 operator
+harnet,Harnet.graphml,2010_10,1,21,21,1.0,v1 operator
+heanet,Heanet.graphml,2011_07,1,7,7,1.0,component size outside 10..200
+hibernia atlantic,HiberniaGlobal.graphml,2011_03,2,55,55,1.0,v1 operator
+hibernia atlantic (canada),HiberniaCanada.graphml,2011_03,1,13,13,1.0,v1 operator
+hibernia atlantic (ireland),HiberniaIreland.graphml,2011_03,1,8,8,1.0,component size outside 10..200
+hibernia atlantic (n. ireland),HiberniaNireland.graphml,2011_03,1,18,18,1.0,v1 operator
+hibernia atlantic (uk),HiberniaUk.graphml,2011_03,1,15,15,1.0,v1 operator
+hibernia atlantic (us),HiberniaUs.graphml,2011_03,1,22,22,1.0,v1 operator
+highwinds,Highwinds.graphml,2011_01,1,18,18,1.0,v1 operator
+hostway international,HostwayInternational.graphml,2011_01,1,16,16,1.0,v1 operator
+hurricane electric,HurricaneElectric.graphml,2010_08,1,24,24,1.0,v1 operator
+ibm,Ibm.graphml,2011_01,1,18,18,1.0,v1 operator
+iij,Iij.graphml,2010_10,1,37,37,1.0,v1 operator
+iinet,Iinet.graphml,2010_08,1,31,31,1.0,v1 operator
+ilan,Ilan.graphml,2008,1,14,14,1.0,v1 operator
+integra telecom,Integra.graphml,2010_08,1,27,27,1.0,v1 operator
+internetmci,Internetmci.graphml,2011_01,1,19,19,1.0,included
+internode,Internode.graphml,2010_06,1,66,66,1.0,v1 operator
+iris networks,Iris.graphml,2010_08,1,51,51,1.0,v1 operator
+istar,Istar.graphml,2011_01,1,23,23,1.0,v1 operator
+itnet,Itnet.graphml,2005,1,11,11,1.0,v1 operator
+janet backbone,Janetbackbone.graphml,2011_03,1,29,29,1.0,v1 operator
+janet external,JanetExternal.graphml,2011_07,1,12,10,0.8333333333333334,v1 operator
+janet lense,Janetlense.graphml,2011_01,1,20,20,1.0,v1 operator
+jgn2plus-japan,Jgn2Plus.graphml,2009,1,18,18,1.0,v1 operator
+karen,Karen.graphml,2010_12,1,25,25,1.0,v1 operator
+kentman,KentmanJan2011.graphml,2011_01,5,38,38,1.0,v1 operator
+kreonet,Kreonet.graphml,2006_09,1,13,13,1.0,v1 operator
+latnet,Latnet.graphml,2007,1,69,69,1.0,included
+layer42,Layer42.graphml,2011_01,1,6,6,1.0,component size outside 10..200
+litnet,Litnet.graphml,2009,1,43,43,1.0,v1 operator
+mren,Mren.graphml,2007,1,6,6,1.0,component size outside 10..200
+myren,Myren.graphml,2011_03,1,37,37,1.0,v1 operator
+napnet,Napnet.graphml,2011_01,1,6,6,1.0,component size outside 10..200
+navigata,Navigata.graphml,2010_10,1,13,13,1.0,v1 operator
+netrail,Netrail.graphml,2011_01,1,7,7,1.0,component size outside 10..200
+niif,Niif.graphml,2009_05,1,36,36,1.0,v1 operator
+noel communications,Noel.graphml,2010_08,1,19,19,1.0,v1 operator
+nordu,Nordu2010.graphml,2010_10,5,18,15,0.8333333333333334,v1 operator
+nsf,Nsfnet.graphml,2011_01,1,13,13,1.0,v1 operator
+nsfcnet,Nsfcnet.graphml,2010_10,1,10,9,0.9,component size outside 10..200
+ntt,Ntt.graphml,2011_03,1,47,32,0.6808510638297872,v1 operator
+pacific-wave,Pacificwave.graphml,2010_05,1,18,18,1.0,included
+packet exchange,Packetexchange.graphml,2010_08,1,21,21,1.0,v1 operator
+padi2,Padi.graphml,2007_01,1,15,7,0.4666666666666667,component size outside 10..200
+peer1,Peer1.graphml,2010_08,1,16,16,1.0,v1 operator
+pern,Pern.graphml,2010_10,1,127,127,1.0,v1 operator
+pionier,PionierL3.graphml,2011_07,1,38,38,1.0,included
+psinet,Psinet.graphml,2011_01,1,24,24,1.0,v1 operator
+quest,Quest.graphml,1998,1,20,20,1.0,v1 operator
+rediris,Rediris.graphml,2011_03,1,19,19,1.0,v1 operator
+renam,Renam.graphml,2007,1,5,5,1.0,component size outside 10..200
+renater,Renater2010.graphml,2010_08,6,43,43,1.0,v1 operator
+restena,Restena.graphml,2011_03,1,19,19,1.0,v1 operator
+reuna,Reuna.graphml,2010,1,37,37,1.0,v1 operator
+rhnet,Rhnet.graphml,2011_03,1,16,16,1.0,v1 operator
+rnp,Rnp.graphml,2010_08,1,31,31,1.0,v1 operator
+roedunet,Roedunet.graphml,2006,1,42,42,1.0,v1 operator
+sanet,Sanet.graphml,2008,1,43,43,1.0,v1 operator
+sanren,Sanren.graphml,2011_03,1,7,7,1.0,component size outside 10..200
+savvis,Savvis.graphml,2011_01,1,19,19,1.0,v1 operator
+sinet,Sinet.graphml,2010_08,1,74,74,1.0,v1 operator
+singaren,Singaren.graphml,2008,1,11,11,1.0,v1 operator
+sprint,Sprint.graphml,2011_01,1,11,11,1.0,v1 operator
+surfnet,Surfnet.graphml,2010_10,1,50,50,1.0,v1 operator
+switch,SwitchL3.graphml,2011,1,42,42,1.0,included
+tecove (level3),Telcove.graphml,<2005,1,73,71,0.9726027397260274,v1 operator
+telecomserbia,Telecomserbia.graphml,2005,2,6,6,1.0,component size outside 10..200
+tinet,Tinet.graphml,2010_08,1,53,53,1.0,v1 operator
+tw telecom,Tw.graphml,2010_08,1,76,71,0.9342105263157895,v1 operator
+twaren,Twaren.graphml,2010_10,1,20,20,1.0,v1 operator
+ulaknet,Ulaknet.graphml,2010_10,1,82,82,1.0,v1 operator
+uni-c,UniC.graphml,2010_10,1,25,25,1.0,v1 operator
+uninet,Uninet.graphml,2010_10,1,13,13,1.0,v1 operator
+uninett,Uninett2011.graphml,2011,3,69,69,1.0,v1 operator
+uran,Uran.graphml,2010_10,1,24,24,1.0,v1 operator
+uunet,Uunet.graphml,2011_01,1,49,49,1.0,v1 operator
+vinaren,Vinaren.graphml,2009,1,25,25,1.0,v1 operator
+wide,WideJpn.graphml,2007,1,30,30,1.0,v1 operator
+xeex,Xeex.graphml,2011_01,1,24,24,1.0,v1 operator
+xspedius,Xspedius.graphml,2010_11,1,34,34,1.0,v1 operator
+yorkdataservices,York.graphml,2011_01,1,23,23,1.0,included
+zamren,Zamren.graphml,2011_07,1,36,35,0.9722222222222222,included

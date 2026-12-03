@@ -1,0 +1,29 @@
+{
+  "variant": {
+    "kind": "mlp",
+    "extended": false,
+    "anchor": false
+  },
+  "name": "mlp_base_uniform_5101",
+  "seed": 5101,
+  "best_epoch": 1,
+  "validation_s": 0.5675523546006945,
+  "history": [
+    {
+      "epoch": 0,
+      "validation_s": 0.5152497468171297
+    },
+    {
+      "epoch": 1,
+      "validation_s": 0.5675523546006945
+    },
+    {
+      "epoch": 2,
+      "validation_s": 0.5417005750868056
+    }
+  ],
+  "training_calls": 63744,
+  "simulation_seconds": 19.714829734293744,
+  "other_update_seconds": 0.9297276032157242,
+  "sha256": "25f41745f779c6bdc6e1b594d336bde7a2090c157b22e2c5c17735a41c305199"
+}

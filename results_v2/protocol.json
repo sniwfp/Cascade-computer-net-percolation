@@ -1,0 +1,39 @@
+{
+  "profile": {
+    "train_repeats": 84,
+    "val_repeats": 3,
+    "test_repeats": 4,
+    "epochs": 2,
+    "sizes": [
+      32,
+      64,
+      128
+    ]
+  },
+  "seeds": [
+    5101,
+    5102,
+    5103,
+    5104,
+    5105
+  ],
+  "budgets": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.5
+  ],
+  "optimizer": {
+    "lr": 0.001,
+    "noise": 0.8,
+    "candidates": 8
+  },
+  "real_cohort": "new Zoo IP operator names; latest IP snapshot; LCC 10..200; exclude v1 isomorphs",
+  "v1_cohort_sha256": "3df5188477fa5556885903bce4ffbe4dbb1e465156b26385f9fd1e691ba04d68",
+  "python": "3.13.5",
+  "torch": "2.15.0",
+  "numpy": "2.5.5",
+  "igraph": "1.0.0",
+  "networkx": "3.7"
+}

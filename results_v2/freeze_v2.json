@@ -1,0 +1,38 @@
+{
+  "winner": {
+    "kind": "sage",
+    "extended": true,
+    "anchor": false
+  },
+  "control": {
+    "kind": "mlp",
+    "extended": true,
+    "anchor": false
+  },
+  "seeds": [
+    5101,
+    5102,
+    5103,
+    5104,
+    5105
+  ],
+  "sha256": {
+    "sage_base_uniform_5101": "e57497218a40e33746537ee9f99b340be2f6113d7fef306b9b864201573bc205",
+    "sage_base_load_5101": "4e3f3d57eca01e73c9ba799ca5a40310906a8fa7e45ee02bdd457373b2e5f1bd",
+    "sage_extended_uniform_5101": "df0ef28af0cdc3d6c02a8831375c301c2c010078b9c6ef245af40b6ae6432a54",
+    "sage_extended_load_5101": "addc4932fc897f60ceeef7b66c171063eef201b98a1c79563ae033e9d22064ef",
+    "mlp_base_uniform_5101": "25f41745f779c6bdc6e1b594d336bde7a2090c157b22e2c5c17735a41c305199",
+    "mlp_base_load_5101": "4c19bfdf8251c22166523894fb6c5145c59e0fd178a3b9620d64cf5ef32e384e",
+    "mlp_extended_uniform_5101": "d1892acad7a7eb331dc6abd3354132adfbf27544912ff76916f6bcd53ba6b80f",
+    "mlp_extended_load_5101": "a57bdcd1caddf76859b7a9d92d2e15bd1421bb64bb71d86d49a2468a3c606497",
+    "sage_extended_uniform_5102": "4dd67a49b1217a07012831e7421630ebe92fd3ac9568b1caac1037d4b8b8b241",
+    "sage_extended_uniform_5103": "af886b35cca0012f4171917f4180dcadb0217d5efd5ccfd2b031dad40c8e5762",
+    "sage_extended_uniform_5104": "67a06bf0fe984addb5f662ea58f8133ff8da53d876e96b697de5fe83a6adeb17",
+    "sage_extended_uniform_5105": "d11d459058f0b812e20f75dfe50f5ee267e482d24d90e4021d8149ac9e64cc48",
+    "mlp_extended_uniform_5102": "af1f4b3f9b91d81f657f81176e5b4deb23d97934e0def1e5e66366aafeb6b1d6",
+    "mlp_extended_uniform_5103": "985acddf7b17602795d5c09d1373a9f413b0f677178d08590edf3cb03ff2c782",
+    "mlp_extended_uniform_5104": "11b87c77b94f98fbca185c052438b0a0c74f10a984af411aa79c9d39e58ff233",
+    "mlp_extended_uniform_5105": "dd53845cec04264276755281d5e7c79b8adc5ef2c1ff2eb8be4c99cfeeace384"
+  },
+  "protocol_sha256": "91bf07a9b5c64488d12548ec2f9df95147175d6aee76d61127565f8e1918ccfe"
+}

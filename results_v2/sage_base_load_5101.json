@@ -1,0 +1,29 @@
+{
+  "variant": {
+    "kind": "sage",
+    "extended": false,
+    "anchor": true
+  },
+  "name": "sage_base_load_5101",
+  "seed": 5101,
+  "best_epoch": 2,
+  "validation_s": 0.5775191695601852,
+  "history": [
+    {
+      "epoch": 0,
+      "validation_s": 0.5644440827546297
+    },
+    {
+      "epoch": 1,
+      "validation_s": 0.5687052408854166
+    },
+    {
+      "epoch": 2,
+      "validation_s": 0.5775191695601852
+    }
+  ],
+  "training_calls": 63744,
+  "simulation_seconds": 20.251243418082595,
+  "other_update_seconds": 1.227110343752429,
+  "sha256": "4e3f3d57eca01e73c9ba799ca5a40310906a8fa7e45ee02bdd457373b2e5f1bd"
+}

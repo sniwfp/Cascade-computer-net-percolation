@@ -1,0 +1,29 @@
+{
+  "variant": {
+    "kind": "sage",
+    "extended": true,
+    "anchor": false
+  },
+  "name": "sage_extended_uniform_5101",
+  "seed": 5101,
+  "best_epoch": 1,
+  "validation_s": 0.5802838360821759,
+  "history": [
+    {
+      "epoch": 0,
+      "validation_s": 0.5152497468171297
+    },
+    {
+      "epoch": 1,
+      "validation_s": 0.5802838360821759
+    },
+    {
+      "epoch": 2,
+      "validation_s": 0.4151950412326389
+    }
+  ],
+  "training_calls": 63744,
+  "simulation_seconds": 16.022314697504044,
+  "other_update_seconds": 1.3495481167919934,
+  "sha256": "df0ef28af0cdc3d6c02a8831375c301c2c010078b9c6ef245af40b6ae6432a54"
+}
