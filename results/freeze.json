@@ -1,0 +1,48 @@
+{
+  "zoo_revision": "51118849b99534f01010d885d66321433a7eef9e",
+  "budgets": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.5
+  ],
+  "heuristic_scores": {
+    "uniform": 0.5088207103587963,
+    "random": 0.3682198230131173,
+    "degree": 0.5377875434027778,
+    "load": 0.5466489438657408
+  },
+  "comparator": "load",
+  "models": {
+    "mlp": {
+      "model": "mlp",
+      "noise": 0.35,
+      "step": 192,
+      "score": 0.5316252531828703,
+      "training_calls": 6056,
+      "training_seconds": 1.2372009160462767,
+      "validation_calls": 1245
+    },
+    "sage": {
+      "model": "sage",
+      "noise": 0.8,
+      "step": 192,
+      "score": 0.5308702256944443,
+      "training_calls": 6056,
+      "training_seconds": 1.6409499996807426,
+      "validation_calls": 1245
+    }
+  },
+  "weights_sha256": {
+    "mlp": "14baf5a8c7265d9075c712bcb3b61d2fb691508ff15df63b9f2d280e898d308a",
+    "sage": "8218ac193ab5401946ac6dc77f1f3e875228fc24cfb3bfc2438e2a69d66b8244"
+  },
+  "primary": "Paired operator mean delta in mixture S, averaged over positive budgets",
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 904
+  },
+  "train_graphs": 96,
+  "validation_graphs": 36
+}
