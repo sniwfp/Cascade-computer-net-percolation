@@ -23,9 +23,9 @@ class Case:
     seed: int
 
 
-def cases(split, repeats, sizes=SIZES):
+def cases(split, repeats, sizes=SIZES, *, repeat_start=0):
     families = FAMILIES if split in ("validation", "v2_validation", "v2_test") else FAMILIES[:2]
-    for family, n, degree, rep in product(families, sizes, DEGREES, range(repeats)):
+    for family, n, degree, rep in product(families, sizes, DEGREES, range(repeat_start, repeat_start + repeats)):
         seed = int(np.random.SeedSequence([SEEDS[split], FAMILIES.index(family), n, degree, rep]).generate_state(1)[0])
         rng = np.random.default_rng(seed)
         while True:
