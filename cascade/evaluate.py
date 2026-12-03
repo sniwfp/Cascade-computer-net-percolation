@@ -29,7 +29,7 @@ def frozen_policies(out):
     return freeze, policies
 
 
-def paired_report(rows, reference, draws, seed):
+def paired_report(rows, reference, draws, seed, candidate="sage"):
     """Average repeats first, budgets second, and give each operator equal weight."""
     groups = defaultdict(list)
     for row in rows:
@@ -47,7 +47,7 @@ def paired_report(rows, reference, draws, seed):
                     if not values:
                         raise ValueError(f"Incomplete pair: {operator}, {budget}, {method}")
                     return np.mean([r[metric] for r in values])
-                deltas.append(score("sage") - score(reference))
+                deltas.append(score(candidate) - score(reference))
             record[metric] = 100 * float(np.mean(deltas))
         pairs.append(record)
     index = np.random.default_rng(seed).integers(len(pairs), size=(draws, len(pairs)))

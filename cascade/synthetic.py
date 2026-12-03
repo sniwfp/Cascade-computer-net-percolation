@@ -10,7 +10,8 @@ from .simulator import Network
 BUDGETS = (0.0, 0.05, 0.1, 0.2, 0.5)
 SIZES = (32, 64, 128)
 DEGREES = (4, 6)
-SEEDS = {"train": 111, "validation": 222, "pilot": 333}
+SEEDS = {"train": 111, "validation": 222, "pilot": 333,
+         "v2_train": 4101, "v2_validation": 4102, "v2_test": 4103}
 FAMILIES = ("ER", "BA", "WS")
 
 
@@ -23,7 +24,7 @@ class Case:
 
 
 def cases(split, repeats, sizes=SIZES):
-    families = FAMILIES if split == "validation" else FAMILIES[:2]
+    families = FAMILIES if split in ("validation", "v2_validation", "v2_test") else FAMILIES[:2]
     for family, n, degree, rep in product(families, sizes, DEGREES, range(repeats)):
         seed = int(np.random.SeedSequence([SEEDS[split], FAMILIES.index(family), n, degree, rep]).generate_state(1)[0])
         rng = np.random.default_rng(seed)

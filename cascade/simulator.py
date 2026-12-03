@@ -1,5 +1,5 @@
 """Exact, synchronous cascades on simple undirected graphs."""
-from functools import lru_cache
+from functools import cached_property, lru_cache
 from time import perf_counter
 
 import igraph as ig
@@ -22,6 +22,20 @@ class Network:
         # Different allocations often visit identical subgraphs, especially at round one.
         self.state = lru_cache(maxsize=256)(self._state)
         self.calls = 0
+
+    @cached_property
+    def extra_features(self):
+        # Midrank percentiles assign equal values to ties, independent of node IDs.
+        ordered = np.sort(self.load)
+        left = ordered.searchsorted(self.load, side="left")
+        right = ordered.searchsorted(self.load, side="right")
+        percentile = (left + right) / (2 * self.n)
+        neighbor_mean = np.array([self.load[ids].mean() if ids else 0.
+                                  for ids in self.graph.get_adjlist()])
+        # A pseudocount allows a positive-load node surrounded by zero-load leaves.
+        log_ratio = np.log1p(self.load) - np.log1p(neighbor_mean)
+        return np.column_stack((percentile, log_ratio, self.graph.coreness(),
+                                np.full(self.n, np.log1p(self.n))))
 
     def _state(self, removed):
         alive = np.flatnonzero(~np.isin(np.arange(self.n), removed))

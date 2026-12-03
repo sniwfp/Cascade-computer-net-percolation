@@ -29,11 +29,13 @@ def policy_step(model, optimizer, case, budget, sigma, rng):
     shares = actions.double().softmax(dim=1).numpy()
     nodes = rng.choice(net.n, 3, replace=False)
     peak = rng.choice(net.maxima, 1)
+    start_sim = perf_counter()
     scores = []
     for share in shares:
         alpha = np.zeros(net.n)
         alpha[net.eligible] = net.n * budget * share
         scores.append(net.evaluate(alpha, nodes, peak)["mixture"])
+    simulation_seconds = perf_counter() - start_sim
     reward = torch.tensor(scores, dtype=mean.dtype)
     advantage = reward - (reward.sum() - reward) / (CANDIDATES - 1)
     loss = -(advantage * policy.log_prob(actions).sum(dim=1)).mean()
@@ -41,6 +43,7 @@ def policy_step(model, optimizer, case, budget, sigma, rng):
     loss.backward()
     torch.nn.utils.clip_grad_norm_(model.parameters(), 2.0)
     optimizer.step()
+    return simulation_seconds
 
 
 def train(out):

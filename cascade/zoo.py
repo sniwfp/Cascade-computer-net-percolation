@@ -24,11 +24,13 @@ def read_snapshot(path):
     return meta, ig.Graph(len(ids), edges).simplify()
 
 
-def snapshots(directory):
+def snapshots(directory, *, require_backbone=True):
     by_operator = defaultdict(list)
     for path in sorted(directory.glob("*.graphml")):
         meta, graph = read_snapshot(path)
-        if meta.get("Layer", "").casefold() != "ip" or meta.get("Backbone", "").casefold() not in {"1", "true"}:
+        if meta.get("Layer", "").casefold() != "ip":
+            continue
+        if require_backbone and meta.get("Backbone", "").casefold() not in {"1", "true"}:
             continue
         operator = " ".join(meta["Network"].casefold().split())
         date = tuple(int(s) for s in re.findall(r"\d+", meta.get("NetworkDate", ""))[:2])
@@ -54,7 +56,7 @@ def snapshots(directory):
     return cohort, manifest
 
 
-def load_zoo(root):
+def load_zoo(root, *, require_backbone=True):
     root = Path(root)
     rev = subprocess.check_output(["git", "-C", root, "rev-parse", "HEAD"], text=True).strip()
     if rev != ZOO_REV:
@@ -62,4 +64,4 @@ def load_zoo(root):
     status = subprocess.check_output(["git", "-C", root, "status", "--porcelain", "--", "graphml"], text=True)
     if status:
         raise ValueError("GraphML checkout differs from the pinned revision")
-    return snapshots(root / "graphml")
+    return snapshots(root / "graphml", require_backbone=require_backbone)
