@@ -39,4 +39,3 @@ class ReservePolicy(nn.Module):
             raise ValueError("Invalid relative budget or no eligible nodes")
         logits = self(net, budget).double().masked_fill(~torch.from_numpy(net.eligible), -torch.inf)
         return (net.n * budget * logits.softmax(0)).numpy()
-

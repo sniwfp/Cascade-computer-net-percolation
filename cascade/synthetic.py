@@ -39,4 +39,3 @@ def cases(split, repeats, sizes=SIZES):
                 break
         yield Case(f"{split}-{family}-{n}-{degree}-{rep}", family,
                    Network(ig.Graph(n, list(g.edges()))), seed)
-

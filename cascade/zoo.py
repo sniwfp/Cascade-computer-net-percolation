@@ -63,4 +63,3 @@ def load_zoo(root):
     if status:
         raise ValueError("GraphML checkout differs from the pinned revision")
     return snapshots(root / "graphml")
-

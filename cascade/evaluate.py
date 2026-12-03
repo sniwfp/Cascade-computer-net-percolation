@@ -125,4 +125,3 @@ def pso_experiment(out):
                              calls=net.calls-before, inference_seconds=inference,
                              simulation_seconds=perf_counter()-start))
     write_csv(out / "pso.csv", rows)
-

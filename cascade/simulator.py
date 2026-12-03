@@ -80,4 +80,3 @@ def heuristic(net, budget, method, rng):
     else:
         raise ValueError(method)
     return allocate(net, budget, weights)
-

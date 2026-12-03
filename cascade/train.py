@@ -95,4 +95,3 @@ def train(out):
         "bootstrap": {"draws": 10000, "seed": 904}, "train_graphs": len(training),
         "validation_graphs": len(validation),
     })
-

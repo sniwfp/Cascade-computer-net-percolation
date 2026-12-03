@@ -12,7 +12,7 @@ from .synthetic import BUDGETS, cases
 
 def write_csv(path, rows):
     with Path(path).open("w", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
 
@@ -86,4 +86,3 @@ def pilot(out):
     fig.tight_layout(rect=(.025, .02, 1, .94))
     fig.savefig(out / "pilot.png", dpi=160)
     plt.close(fig)
-
